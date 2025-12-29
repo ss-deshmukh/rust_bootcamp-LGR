@@ -1,0 +1,1 @@
+/home/ssd/Documents/Personal\ Library/Personal/Education/Informal/Rust\ Programming/rust_bootcamp-LGR/0\ -\ Begineer/0\ -\ get\ up\ &\ running\ fast/hello_world/target/debug/hello_world: /home/ssd/Documents/Personal\ Library/Personal/Education/Informal/Rust\ Programming/rust_bootcamp-LGR/0\ -\ Begineer/0\ -\ get\ up\ &\ running\ fast/hello_world/src/main.rs
